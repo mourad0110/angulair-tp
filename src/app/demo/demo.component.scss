@@ -1,0 +1,55 @@
+// SCSS variable
+$primaryColor: #3f51b5;
+
+.demo-card {
+  padding: 2rem;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+  
+  mat-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  .logo {
+    max-width: 200px;
+    height: auto;
+    border-radius: 4px;
+  }
+}
+
+.content-container {
+  text-align: center;
+  
+  .title {
+    color: $primaryColor;
+    margin: 0 0 1rem 0;
+    font-size: 2rem;
+    font-weight: 500;
+  }
+  
+  .description {
+    color: #666;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+

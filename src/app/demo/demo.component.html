@@ -1,0 +1,17 @@
+<mat-card class="demo-card">
+  <mat-card-content>
+    <div class="logo-container">
+      <img src="assets/logo.png" alt="Logo" class="logo">
+    </div>
+    
+    <div class="content-container" *ngIf="demoData">
+      <h1 class="title">{{ demoData.title }}</h1>
+      <p class="description">{{ demoData.description }}</p>
+    </div>
+    
+    <div class="button-container">
+      <button mat-raised-button color="primary">Angular Material Button</button>
+    </div>
+  </mat-card-content>
+</mat-card>
+
